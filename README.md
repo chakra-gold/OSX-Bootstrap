@@ -1,3 +1,19 @@
+# OSX-Bootstrap
+
+Personal checklist for setting up a new Mac (OS X): fonts and apps, Xcode Command Line Tools, Oh My ZSH, Finder/Dock/keyboard preferences via `defaults write`, Homebrew packages, Git/GitHub setup and nginx auto start. The repository also keeps a zsh theme, `juanghurtado.zsh-theme`.
+
+**Status:** inactive since 06/05/2015 (last commit). The commands and links below date from 2014–2015 and were not updated since; check them against current macOS and Homebrew before running anything.
+
+## Recap (2014–2015)
+
+- 06/08/2014: first version of the checklist (v1.1.4), with Secrets PrefPane added and a Markdown fix the next day.
+- 08/10/2014: zsh theme `juanghurtado.zsh-theme` added.
+- 13/11/2014: nginx install and auto-start steps.
+- 06/05/2015: `ccat` added to the Homebrew packages.
+- No commits since 06/05/2015.
+
+---
+
 #Mac OS X
 
 * [Mensch coding font](http://robey.lag.net/2010/06/21/mensch-font.html)
